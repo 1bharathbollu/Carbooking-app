@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App-wide background gradient and star overlay */
+body {
+  @apply text-gray-800;
+  background-image: url("https://images.unsplash.com/photo-1549921296-3a6b85bf1d87?q=80&w=1974&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Offset top content to account for fixed navbar height */
+.content-offset {
+  padding-top: 64px; /* ~16px padding + ~48px nav height */
+}
+
+.bg-hero {
+  background-image: url("https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?q=80&w=1974&auto=format&fit=crop");
+  @apply bg-cover bg-center;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+}
+
+.container {
+    @apply mx-auto px-4;
+}
+
+.btn {
+    @apply bg-blue-500 text-white font-semibold py-2 px-4 rounded;
+}
+
+.btn:hover {
+    @apply bg-blue-600;
+}
+
+.card {
+    @apply bg-white bg-opacity-80 shadow-xl rounded-xl p-4 transition-transform transform hover:-translate-y-1 hover:shadow-2xl;
+}
+
+.form-input {
+    @apply border border-gray-300 rounded-md p-2 w-full;
+}
+
+.form-label {
+    @apply block text-sm font-medium text-gray-700;
+}
+
+.navbar {
+    @apply bg-blue-500 p-4 text-white;
+}
+
+.nav-link {
+    @apply text-white hover:underline;
+}
